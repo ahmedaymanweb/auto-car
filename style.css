@@ -34,3 +34,92 @@
 .floating-actions .float-wa svg{width:30px;height:30px}
 .floating-actions b{font-size:9px}
 @media(max-width:700px){.hero-visual{height:auto;order:-1;padding:0}.hero-photo{width:100%;height:auto;aspect-ratio:1280/400;border-radius:13px;border-width:0}.hero-photo img{object-fit:contain}.floating-actions a{width:52px;height:52px}.floating-actions svg{width:24px;height:24px}}
+
+
+/* Full-width animated hero banner */
+.hero-banner{
+  position:relative;
+  width:100%;
+  min-height:clamp(260px, 37vw, 560px);
+  padding:0;
+  margin:0;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#eaf4fc;
+  isolation:isolate;
+}
+.hero-banner-image{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  height:100%;
+  z-index:-2;
+  animation:bannerReveal 1.15s cubic-bezier(.2,.7,.2,1) both;
+}
+.hero-banner-image img{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  object-position:center;
+  filter:saturate(1.04) contrast(1.02);
+}
+.hero-banner:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  background:linear-gradient(90deg,rgba(8,29,52,.56),rgba(8,29,52,.08) 68%,transparent);
+  opacity:.22;
+}
+.hero-banner-overlay{
+  width:100%;
+  min-height:inherit;
+  display:flex;
+  align-items:flex-end;
+  padding:30px 0;
+  background:linear-gradient(0deg,rgba(9,30,52,.55),transparent 55%);
+}
+.hero-banner-content{
+  color:#fff;
+  animation:heroTextIn .9s .25s both;
+}
+.hero-banner-content .eyebrow{color:#fff;text-shadow:0 2px 12px #10243d}
+.hero-banner-content h1{
+  max-width:650px;
+  margin:8px 0 3px;
+  font-size:clamp(25px,3.5vw,46px);
+  line-height:1.35;
+  color:#fff;
+  text-shadow:0 3px 18px rgba(0,0,0,.35);
+}
+.hero-banner-content h1 em{color:#9ce6ff}
+.hero-banner-content p{font-size:clamp(12px,1.3vw,16px);font-weight:800;color:#fff;text-shadow:0 2px 12px #10243d}
+.hero-banner-content .hero-actions{margin-top:15px}
+.hero-banner-content .btn-ghost{background:rgba(255,255,255,.94);border:0}
+@keyframes bannerReveal{
+  from{opacity:0;transform:scale(1.045);filter:blur(5px)}
+  to{opacity:1;transform:scale(1);filter:blur(0)}
+}
+@keyframes heroTextIn{
+  from{opacity:0;transform:translateY(22px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@media(max-width:700px){
+  .hero-banner{min-height:0;aspect-ratio:1280/360}
+  .hero-banner-image img{object-fit:contain}
+  .hero-banner-overlay{padding:12px 0;background:linear-gradient(0deg,rgba(9,30,52,.68),transparent 75%)}
+  .hero-banner-content .eyebrow{font-size:9px}
+  .hero-banner-content h1{font-size:clamp(14px,4.2vw,22px);margin:2px 0}
+  .hero-banner-content p{font-size:9px;line-height:1.5}
+  .hero-banner-content .hero-actions{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-banner-image,.hero-banner-content{animation:none}
+}
