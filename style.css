@@ -123,3 +123,49 @@
 @media(prefers-reduced-motion:reduce){
   .hero-banner-image,.hero-banner-content{animation:none}
 }
+
+
+/* Final hero correction: image only, edge-to-edge, no text overlay */
+.hero.hero-banner{
+  display:block!important;
+  width:100%!important;
+  min-height:0!important;
+  height:auto!important;
+  aspect-ratio:auto!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  background:#eaf4fc!important;
+  border:0!important;
+  border-radius:0!important;
+}
+.hero-banner-image{
+  position:relative!important;
+  inset:auto!important;
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  z-index:1!important;
+  animation:heroImageEnter 1.05s cubic-bezier(.2,.7,.2,1) both!important;
+}
+.hero-banner-image img{
+  display:block!important;
+  width:100%!important;
+  height:auto!important;
+  max-width:none!important;
+  object-fit:initial!important;
+  object-position:center!important;
+  filter:none!important;
+}
+.hero-banner-overlay{display:none!important}
+.intro.section{margin-top:0!important;padding-top:clamp(24px,3vw,42px)!important}
+@keyframes heroImageEnter{
+  from{opacity:0;transform:translateY(-12px);filter:blur(3px)}
+  to{opacity:1;transform:translateY(0);filter:blur(0)}
+}
+@media(max-width:700px){
+  .hero.hero-banner{width:100%!important;margin:0!important;padding:0!important}
+  .hero-banner-image img{width:100%!important;height:auto!important}
+  .intro.section{padding-top:22px!important}
+}
+@media(prefers-reduced-motion:reduce){.hero-banner-image{animation:none!important}}
