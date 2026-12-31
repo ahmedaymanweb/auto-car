@@ -1,97 +1,597 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ورشة على بابك - صيانة سيارات متنقلة بالرياض، توضيب مكائن، عفشة، فحص كمبيوتر وخدمة عند بابك.">
-  <meta name="theme-color" content="#f5f8fc">
-  <title>ورشة على بابك | صيانة سيارات متنقلة بالرياض</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.title">على بابك أوتو | صيانة سيارات متنقلة في الرياض</title>
+<meta name="description" data-i18n-attr="content:meta.desc" content="ورشة على بابك أوتو: صيانة سيارات متنقلة في الرياض. توضيب ماكينة، عفشة، فحص وبرمجة كمبيوتر، وميكانيكا عامة أمام بيتك. شمال وشرق ووسط الرياض، 0546703066.">
+<meta name="keywords" content="صيانة سيارات متنقلة الرياض, ورشة متنقلة الرياض, توضيب ماكينة, عفشة, فحص كمبيوتر سيارة, ميكانيكي متنقل, على بابك أوتو">
+<meta name="theme-color" content="#123a5a">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.alibabakauto.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="على بابك أوتو">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" data-i18n-attr="content:meta.ogtitle" content="ورشة على بابك أوتو، صيانة سيارات متنقلة في الرياض">
+<meta property="og:description" data-i18n-attr="content:meta.desc" content="صيانة سيارات متنقلة في الرياض: توضيب ماكينة، عفشة، كمبيوتر، وميكانيكا عامة أمام بيتك.">
+<meta property="og:url" content="https://www.alibabakauto.com/">
+<meta property="og:image" content="https://www.alibabakauto.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "على بابك أوتو",
+  "alternateName": "Ali Babak Auto",
+  "description": "صيانة سيارات متنقلة في الرياض: توضيب ماكينة، عفشة، فحص وبرمجة كمبيوتر، وميكانيكا عامة أمام باب البيت.",
+  "url": "https://www.alibabakauto.com/",
+  "telephone": "+966546703066",
+  "image": "https://www.alibabakauto.com/assets/img/og.jpg",
+  "logo": "https://www.alibabakauto.com/assets/img/logo.jpg",
+  "priceRange": "حسب الخدمة",
+  "areaServed": [
+    {"@type":"City","name":"الرياض","address":{"@type":"PostalAddress","addressLocality":"الرياض","addressCountry":"SA"}},
+    {"@type":"Place","name":"شمال الرياض"},
+    {"@type":"Place","name":"شرق الرياض"},
+    {"@type":"Place","name":"وسط الرياض"}
+  ],
+  "knowsLanguage": ["ar","en"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "خدمات الصيانة المتنقلة",
+    "itemListElement": [
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"توضيب ماكينة"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"عفشة"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"فحص وبرمجة كمبيوتر السيارة"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"ميكانيكا عامة"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"خدمة أمام البيت"}}
+    ]
+  }
+}
+</script>
 </head>
-<body>
-<header class="site-header">
-  <div class="container nav-wrap">
-    <a class="brand" href="index.html"><img src="logo.jpeg" alt="شعار ورشة على بابك" onerror="this.style.display='none'"><span>ورشة <b>على بابك</b><small>صيانة متنقلة بالرياض</small></span></a>
-    <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
-    <nav class="main-nav"><a class="active" href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="contact.html">اتصل بنا</a><a class="nav-cta" href="https://wa.me/966546703066" target="_blank" rel="noopener">اطلب خدمة الآن</a></nav>
+<body data-page="home">
+<a class="sr-only" href="#main" data-i18n="a11y.skip">تخطَّ إلى المحتوى</a>
+
+<!-- ============ Top bar ============ -->
+<div class="topbar">
+  <div class="container">
+    <ul class="topbar__list">
+      <li><span class="topbar__dot" aria-hidden="true"></span><span data-i18n="topbar.status">نستقبل طلباتكم، شمال · شرق · وسط الرياض</span></li>
+      <li>
+        <a href="tel:0546703066" dir="ltr">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          0546703066
+        </a>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span data-i18n="topbar.area">الرياض، المملكة العربية السعودية</span>
+      </li>
+    </ul>
+    <a href="contact.html" data-i18n="topbar.cta">اطلب الخدمة</a>
+  </div>
+</div>
+
+<!-- ============ Header ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="assets/img/logo.jpg" alt="شعار على بابك أوتو" data-i18n-attr="alt:brand.alt" width="52" height="52">
+        <span class="brand__text">
+          <span class="brand__name" data-i18n="brand.name">على بابك أوتو</span>
+          <span class="brand__tag" data-i18n="brand.tag">صيانة متنقلة بالرياض</span>
+        </span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li class="nav__panel-head">
+          <span class="nav__panel-brand">
+            <img src="assets/img/logo.jpg" alt="" aria-hidden="true" width="40" height="40" loading="lazy">
+            <span data-i18n="brand.name">على بابك أوتو</span>
+          </span>
+          <button class="nav__close" type="button" id="navClose" aria-label="إغلاق القائمة" data-i18n-aria="nav.close">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </li>
+        <li><a href="index.html" aria-current="page" data-i18n="nav.home">الرئيسية</a></li>
+        <li><a href="index.html#services" data-i18n="nav.services">خدماتنا</a></li>
+        <li><a href="index.html#how" data-i18n="nav.how">كيف نعمل</a></li>
+        <li><a href="index.html#areas" data-i18n="nav.areas">مناطق التغطية</a></li>
+        <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+        <li><a href="contact.html" data-i18n="nav.contact">اتصل بنا</a></li>
+        <li class="nav__panel-foot">
+          <a class="btn btn--navy" href="tel:0546703066">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <span data-i18n="nav.callNow">اتصل الآن: 0546703066</span>
+          </a>
+        </li>
+      </ul>
+      <div class="nav__actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang-btn="ar" aria-pressed="true">العربية</button>
+          <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--sm btn--navy nav__call" href="tel:0546703066">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          <span data-i18n="nav.call">اتصل الآن</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" data-i18n-aria="nav.menu" aria-label="القائمة"><span></span></button>
+      </div>
+    </nav>
   </div>
 </header>
+<div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
 
-<main>
-<section class="hero hero-banner" aria-label="ورشة على بابك - صيانة متنقلة بالرياض">
-  <div class="hero-banner-image">
-    <img src="1.jpeg" alt="ورشة على بابك - صيانة سيارات متنقلة في الرياض">
+<main id="main">
+
+<!-- ============ Hero ============ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero__grid">
+      <div class="hero__copy" data-reveal>
+        <span class="eyebrow" data-i18n="hero.eyebrow">ورشة متنقلة في الرياض</span>
+        <h1><span class="hl" data-i18n="hero.title.hl">ورشة على بابك</span><br><span class="h1-rest" data-i18n="hero.title.rest">صيانة سيارتك في مكانك</span></h1>
+        <p class="hero__text" data-i18n="hero.text">توضيب ماكينة، عفشة، فحص وبرمجة كمبيوتر، وميكانيكا عامة. نوصلك في شمال وشرق ووسط الرياض، ونشتغل قدام بيتك أو مكتبك بأدوات وأجهزة فحص كاملة، بدون ما تسحب سيارتك ولا تستنى في ورشة.</p>
+        <div class="hero__chips">
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="hero.chip1">خدمة أمام البيت</span></span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg><span data-i18n="hero.chip2">فحص بالكمبيوتر</span></span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-i18n="hero.chip3">شمال · شرق · وسط الرياض</span></span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--lg" href="tel:0546703066">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <span data-i18n="hero.cta1">اتصل الآن: 0546703066</span>
+          </a>
+          <a class="btn btn--lg btn--wa" href="https://wa.me/966546703066" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.3-1.7c-.1-.3 0-.4.1-.5l.4-.5a2 2 0 0 0 .3-.5.6.6 0 0 0 0-.5c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.6 4 5.3 5.3 0 0 0 3.2.6 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+            <span data-i18n="hero.cta2">كلّمنا واتساب</span>
+          </a>
+        </div>
+        <p class="hero__note"><b data-i18n="hero.noteB">رقم واحد للتواصل:</b> <span data-i18n="hero.note">اتصال أو واتساب، بدون وسيط وبدون انتظار.</span></p>
+      </div>
+
+      <div class="hero__visual" data-reveal="zoom">
+        <div class="hero__frame tilt" id="heroFrame">
+          <img src="assets/img/hero.jpg" alt="فريق على بابك أوتو يصلح سيارة أمام منزل في الرياض" data-i18n-attr="alt:hero.alt" width="1600" height="609" fetchpriority="high">
+        </div>
+        <div class="hero__row">
+          <div class="hero__stat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17V7a1 1 0 0 1 1-1h9v11"/><path d="M13 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+            <div>
+              <b data-i18n="hero.statTitle">خدمة أمام البيت</b>
+              <span data-i18n="hero.statSub">بدون سحب سيارة</span>
+            </div>
+          </div>
+          <div class="hero__stat">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 9h6v6H9z"/></svg>
+            <div>
+              <b data-i18n="hero.statTitle2">فحص بالكمبيوتر</b>
+              <span data-i18n="hero.statSub2">تشخيص قبل التغيير</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="intro section"><div class="container intro-grid"><div class="section-tag">01 / من نحن</div><div><h2>الميكانيكي عندك،<br><em>بدون ما تتحرك من مكانك.</em></h2></div><div class="intro-text"><p>نعرف أن تعطل السيارة أو ظهور صوت غير معتاد ممكن يعطّل يومك. لذلك نقدم لك مفهوم الصيانة المتنقلة: تتواصل معنا، تشرح المشكلة، وترسل موقعك، ونرتب معك الزيارة المناسبة.</p><a class="text-link" href="about.html">اكتشف قصتنا <span></span></a></div></div></section>
-
-<section class="services section"><div class="container"><div class="section-heading reveal"><div><span class="eyebrow">خدماتنا</span><h2>عناية متكاملة<br><em>لكل جزء في سيارتك</em></h2></div><p>من التشخيص إلى الصيانة، نركز على فهم المشكلة أولاً ثم توضيح الحل المناسب لك قبل البدء.</p></div>
-<div class="service-grid">
-  <article class="service-card featured reveal"><div class="service-icon">⚙</div><span class="service-no">01</span><h3>توضيب المكينة</h3><p>فحص حالة المحرك وتقييم الأعطال، مع توضيح الخيارات المناسبة لأعمال الإصلاح والتوضيب حسب حالة السيارة.</p><a href="contact.html">اطلب الخدمة <b></b></a></article>
-  <article class="service-card reveal"><div class="service-icon">◈</div><span class="service-no">02</span><h3>صيانة العفشة</h3><p>فحص نظام التعليق ومكونات العفشة، ومتابعة الأصوات والاهتزازات والملاحظات أثناء القيادة.</p><a href="contact.html">اطلب الخدمة <b></b></a></article>
-  <article class="service-card reveal"><div class="service-icon">⌘</div><span class="service-no">03</span><h3>فحص كمبيوتر</h3><p>قراءة أكواد الأعطال الإلكترونية والمساعدة في تحديد مصدر المشكلة قبل اتخاذ قرار الإصلاح.</p><a href="contact.html">اطلب الخدمة <b></b></a></article>
-  <article class="service-card reveal"><div class="service-icon">✣</div><span class="service-no">04</span><h3>صيانة ميكانيكية</h3><p>متابعة الأعطال الميكانيكية الشائعة وفحص الأجزاء المرتبطة بأداء السيارة وسلامة تشغيلها.</p><a href="contact.html">اطلب الخدمة <b></b></a></article>
-  <article class="service-card reveal"><div class="service-icon">⌖</div><span class="service-no">05</span><h3>خدمة متنقلة</h3><p>ننسق معك للوصول إلى موقعك داخل الرياض حسب نوع الخدمة وتوفر الفني والموعد المناسب.</p><a href="contact.html">اطلب الخدمة <b></b></a></article>
-  <article class="service-card reveal"><div class="service-icon">✓</div><span class="service-no">06</span><h3>تشخيص الأعطال</h3><p>استمع لنا بوصف المشكلة: متى تظهر؟ هل يصاحبها صوت أو لمبة تحذير؟ نبدأ بتقييم واضح للحالة.</p><a href="contact.html">اطلب الخدمة <b></b></a></article>
-</div></div></section>
-
-<section class="dark-band section"><div class="container dark-grid"><div class="dark-copy reveal"><span class="eyebrow light">ليش تختارنا؟</span><h2>مشوار الورشة؟<br><em>خلّه علينا.</em></h2><p>بدلاً من إضاعة وقتك في البحث عن ورشة والانتظار، ابدأ بالتواصل معنا. ننسق معك ونوضح لك الخطوات المتاحة حسب موقعك وحالة السيارة.</p><a class="btn btn-white" href="https://wa.me/966546703066" target="_blank">تواصل عبر واتساب </a></div><div class="benefit-list">
-  <div class="benefit reveal"><b>01</b><div><h3>نصل إلى موقعك</h3><p>خدمة متنقلة داخل الرياض بالتنسيق المسبق.</p></div><span></span></div>
-  <div class="benefit reveal"><b>02</b><div><h3>تواصل مباشر وواضح</h3><p>اشرح المشكلة واحصل على توجيه أولي قبل الزيارة.</p></div><span></span></div>
-  <div class="benefit reveal"><b>03</b><div><h3>اهتمام بالتفاصيل</h3><p>نحرص على فهم الأعراض ومراجعة الحالة قبل اقتراح الحل.</p></div><span></span></div>
-  <div class="benefit reveal"><b>04</b><div><h3>خدمات متنوعة</h3><p>من العفشة وفحص الكمبيوتر إلى أعمال المحرك.</p></div><span></span></div>
-</div></div></section>
-
-<section class="process section"><div class="container"><div class="center-heading reveal"><span class="eyebrow">كيف نعمل؟</span><h2>أربع خطوات وتكون <em>بدأت الحل</em></h2><p>خلّ طلب الصيانة بسيط وواضح من أول رسالة.</p></div><div class="steps">
-  <div class="step reveal"><span>01</span><div class="step-symbol">✆</div><h3>تواصل معنا</h3><p>اتصل أو أرسل رسالة واتساب واشرح لنا المشكلة.</p></div>
-  <div class="step reveal"><span>02</span><div class="step-symbol">⌖</div><h3>أرسل موقعك</h3><p>حدد الحي وموقع السيارة داخل مدينة الرياض.</p></div>
-  <div class="step reveal"><span>03</span><div class="step-symbol">⚙</div><h3>ننسق الزيارة</h3><p>نتفق معك على نوع الخدمة والموعد والتفاصيل.</p></div>
-  <div class="step reveal"><span>04</span><div class="step-symbol">✓</div><h3>ابدأ الصيانة</h3><p>يتم فحص الحالة وتوضيح الإجراء المناسب قبل التنفيذ.</p></div>
-</div></div></section>
-
-<section class="coverage section"><div class="container coverage-grid"><div class="coverage-copy reveal"><span class="eyebrow">نخدمك في الرياض</span><h2>وين ما كانت سيارتك،<br><em>خلّنا نعرف موقعك.</em></h2><p>نستقبل طلبات الصيانة المتنقلة في أحياء ومناطق مدينة الرياض. أرسل اسم الحي وموقع السيارة على واتساب لنتأكد من إمكانية خدمتك ونرتب الموعد.</p><ul class="check-list"><li>شمال الرياض</li><li>شرق الرياض</li><li>غرب الرياض</li><li>جنوب ووسط الرياض</li></ul><a class="text-link" href="contact.html">تواصل وحدد موقعك </a></div><div class="map-card reveal"><div class="map-label"><span>⌖</span><div><b>الرياض، المملكة العربية السعودية</b><small>نطاق الخدمة حسب التنسيق</small></div></div><iframe title="خريطة مدينة الرياض" src="https://www.google.com/maps?q=Riyadh%20Saudi%20Arabia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section>
-
-
-<section class="customer-care section"><div class="container care-grid">
-  <div class="care-copy reveal"><span class="eyebrow">خدمة العملاء</span><h2>تحتاج مساعدة؟<br><em>فريقنا معك خطوة بخطوة.</em></h2>
-    <p>سواء عندك استفسار عن خدمة، أو تحتاج توضيحاً قبل الحجز، أو حابب تتابع طلب الصيانة، تواصل معنا وسنساعدك في معرفة الخطوة المناسبة.</p>
-    <div class="care-points"><div><span>✓</span> استقبال استفسارات الصيانة</div><div><span>✓</span> المساعدة في تحديد نوع الخدمة</div><div><span>✓</span> متابعة تنسيق الموعد والموقع</div></div>
-    <div class="care-actions"><a class="btn btn-primary" href="https://wa.me/966546703066?text=مرحباً، أحتاج مساعدة من خدمة العملاء" target="_blank" rel="noopener">تحدث مع خدمة العملاء </a><a class="care-phone" href="tel:0546703066">0546703066</a></div>
+<!-- ============ Marquee ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span class="marquee__item" data-i18n="mq.1">توضيب ماكينة</span>
+    <span class="marquee__item" data-i18n="mq.2">عفشة</span>
+    <span class="marquee__item" data-i18n="mq.3">فحص وبرمجة كمبيوتر</span>
+    <span class="marquee__item" data-i18n="mq.4">ميكانيكا عامة</span>
+    <span class="marquee__item" data-i18n="mq.5">خدمة أمام البيت</span>
+    <span class="marquee__item" data-i18n="mq.6">شمال الرياض</span>
+    <span class="marquee__item" data-i18n="mq.7">شرق الرياض</span>
+    <span class="marquee__item" data-i18n="mq.8">وسط الرياض</span>
+    <span class="marquee__item" data-i18n="mq.1">توضيب ماكينة</span>
+    <span class="marquee__item" data-i18n="mq.2">عفشة</span>
+    <span class="marquee__item" data-i18n="mq.3">فحص وبرمجة كمبيوتر</span>
+    <span class="marquee__item" data-i18n="mq.4">ميكانيكا عامة</span>
+    <span class="marquee__item" data-i18n="mq.5">خدمة أمام البيت</span>
+    <span class="marquee__item" data-i18n="mq.6">شمال الرياض</span>
+    <span class="marquee__item" data-i18n="mq.7">شرق الرياض</span>
+    <span class="marquee__item" data-i18n="mq.8">وسط الرياض</span>
   </div>
-  <div class="care-panel reveal"><div class="care-panel-top"><span class="care-live"></span><b>كيف نقدر نساعدك؟</b><small>ورشة على بابك</small></div>
-    <div class="chat-bubble customer-bubble">السلام عليكم، عندي استفسار عن صيانة السيارة.</div>
-    <div class="chat-bubble support-bubble">وعليكم السلام ورحمة الله، حياك الله. يسعدنا نخدمك. أرسل نوع السيارة والموديل ووصف المشكلة والحي الموجود فيه.</div>
-    <div class="chat-bubble customer-bubble">تمام، برسل لكم التفاصيل على واتساب.</div>
-    <div class="chat-reply"><span>نحن هنا لمساعدتك</span><span></span></div>
+</div>
+
+<!-- ============ Quick facts ============ -->
+<section class="section section--tight" aria-labelledby="factsTitle">
+  <h2 id="factsTitle" class="sr-only" data-i18n="facts.title">أرقام سريعة</h2>
+  <div class="container">
+    <div class="facts">
+      <article class="fact" data-reveal>
+        <div class="fact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 21H3l9.7-9.7a4 4 0 0 1 2-5z"/></svg></div>
+        <div class="fact__num"><span data-count="5">5</span><small data-i18n="facts.f1unit">خدمات</small></div>
+        <div class="fact__label" data-i18n="facts.f1">خدمات أساسية تحت سقف واحد</div>
+      </article>
+      <article class="fact" data-reveal>
+        <div class="fact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div class="fact__num"><span data-count="3">3</span><small data-i18n="facts.f2unit">مناطق</small></div>
+        <div class="fact__label" data-i18n="facts.f2">شمال وشرق ووسط الرياض</div>
+      </article>
+      <article class="fact" data-reveal>
+        <div class="fact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg></div>
+        <div class="fact__num" data-i18n="facts.f3num">فحص دقيق</div>
+        <div class="fact__label" data-i18n="facts.f3">بالكمبيوتر قبل تغيير أي قطعة</div>
+      </article>
+      <article class="fact" data-reveal>
+        <div class="fact__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17V7a1 1 0 0 1 1-1h9v11"/><path d="M13 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+        <div class="fact__num" data-i18n="facts.f4num">أمام البيت</div>
+        <div class="fact__label" data-i18n="facts.f4">نجيك بمكان سيارتك</div>
+      </article>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section class="reviews section"><div class="container"><div class="section-heading review-heading"><div><span class="eyebrow">آراء العملاء</span><h2>ثقتكم تهمنا،<br><em>ورأيكم يصنع الفرق.</em></h2></div><p>نسعد بسماع تجربتك بعد الخدمة. أضف هنا تقييمات العملاء الحقيقية بعد أخذ موافقتهم، حتى يتعرف الزوار على تجارب موثوقة.</p></div>
-  <div class="reviews-grid">
-    <article class="review-card reveal"><div class="review-stars">★★★★★</div><p>اكتب هنا رأي العميل الحقيقي عن سهولة التواصل وتنسيق موعد الصيانة.</p><div class="review-author"><span>ع</span><div><b>اسم العميل</b><small>عميل — بعد موافقته على النشر</small></div></div></article>
-    <article class="review-card reveal"><div class="review-stars">★★★★★</div><p>أضف هنا تجربة عميلك بخصوص الفحص أو الخدمة التي حصل عليها، بكلماته الفعلية.</p><div class="review-author"><span>م</span><div><b>اسم العميل</b><small>عميل — بعد موافقته على النشر</small></div></div></article>
-    <article class="review-card reveal"><div class="review-stars">★★★★★</div><p>يمكنك استبدال هذا النص بتقييم حقيقي يوضح انطباع العميل عن الخدمة والتعامل.</p><div class="review-author"><span>س</span><div><b>اسم العميل</b><small>عميل — بعد موافقته على النشر</small></div></div></article>
+<!-- ============ Services ============ -->
+<section class="section" id="services" aria-labelledby="servicesTitle">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow" data-i18n="services.eyebrow">خدماتنا</span>
+      <h2 id="servicesTitle" data-i18n="services.title">كل اللي تحتاجه سيارتك… في مكانها</h2>
+      <p data-i18n="services.sub">خمس خدمات أساسية نقدمها متنقلة في الرياض. اختر الخدمة، كلّمنا، ونحدد معاك المكان والوقت.</p>
+    </div>
+    <div class="grid grid--3">
+      <article class="card" data-reveal>
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h4l2-3h4l2 3h4"/><path d="M4 12v5h16v-5"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/><path d="M12 4v3M9 5.5 12 7l3-1.5"/></svg></div>
+        <h3 data-i18n="s1.title">توضيب ماكينة</h3>
+        <p data-i18n="s1.text">فك وفحص وتجميع المكينة، وتغيير القطع التالفة، وتجربة تشغيل قبل التسليم. توضيب كامل أو إصلاح الجزء اللي فيه المشكلة.</p>
+        <a class="card__link" href="contact.html"><span data-i18n="common.request">اطلب الخدمة</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12c0-3 2-5 5-5s5 2 5 5-2 5-5 5-5-2-5-5z"/><path d="M13 12c0-3 2-5 5-5s3 2 3 5-1 5-3 5"/><path d="M6 7v10M10 7v10"/></svg></div>
+        <h3 data-i18n="s2.title">عفشة</h3>
+        <p data-i18n="s2.text">فحص وإصلاح نظام التعليق والتوجيه: مساعدين، مقصات، جلد، أذرعة، ورود، ورجة الدركسيون، وكل ما يخلي العربية ثابتة على الطريق.</p>
+        <a class="card__link" href="contact.html"><span data-i18n="common.request">اطلب الخدمة</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div>
+        <h3 data-i18n="s3.title">فحص وبرمجة كمبيوتر السيارة</h3>
+        <p data-i18n="s3.text">قراءة أعطال الكمبيوتر وتشخيص المشكلة قبل تغيير أي قطعة، وبرمجة ما يحتاج برمجة بعد الإصلاح أو تغيير القطع.</p>
+        <a class="card__link" href="contact.html"><span data-i18n="common.request">اطلب الخدمة</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 21H3l9.7-9.7a4 4 0 0 1 2-5z"/></svg></div>
+        <h3 data-i18n="s4.title">ميكانيكا عامة</h3>
+        <p data-i18n="s4.text">صيانة دورية، تغيير زيت وفلاتر، سيور، طرمبة ماء، راديتر، وكل أعمال الميكانيكا اللي تحتاجها العربية في الاستخدام اليومي.</p>
+        <a class="card__link" href="contact.html"><span data-i18n="common.request">اطلب الخدمة</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="card" data-reveal>
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17V7a1 1 0 0 1 1-1h9v11"/><path d="M13 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+        <h3 data-i18n="s5.title">خدمة أمام البيت</h3>
+        <p data-i18n="s5.text">نجيك في المكان اللي فيها سيارتك: البيت، المكتب، أو أي مكان داخل نطاق التغطية في الرياض. عربيتنا مجهزة بالأدوات وأجهزة الفحص.</p>
+        <a class="card__link" href="contact.html"><span data-i18n="common.request">اطلب الخدمة</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="card card--cta" data-reveal>
+        <h3 data-i18n="services.ctaTitle">محتار في المشكلة؟</h3>
+        <p data-i18n="services.ctaText">كلّمنا ووصف لنا العَرَض. نساعدك تحدد الخدمة المناسبة قبل ما نوصلك.</p>
+        <a class="btn" href="tel:0546703066">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          <span data-i18n="services.ctaBtn">اتصل: 0546703066</span>
+        </a>
+      </article>
+    </div>
   </div>
-  <p class="reviews-note">ملاحظة: النصوص والأسماء أعلاه أماكن مخصصة لإضافة تقييمات حقيقية وليست شهادات عملاء فعلية.</p>
-  <div class="reviews-cta"><span>سبق وخدمتنا؟ شاركنا رأيك وتجربتك.</span><a href="https://wa.me/966546703066?text=مرحباً، أرغب في مشاركة تقييمي لخدمتكم" target="_blank" rel="noopener">أرسل تقييمك عبر واتساب </a></div>
-</div></section>
+</section>
 
-<section class="faq section"><div class="container faq-grid"><div><span class="eyebrow">أسئلة شائعة</span><h2>عندك استفسار؟<br><em>هنا بعض الإجابات</em></h2><p>إذا ما لقيت إجابة سؤالك، تواصل معنا مباشرة ونساعدك.</p><a class="btn btn-primary" href="contact.html">اسألنا الآن </a></div><div class="faq-list">
-  <details><summary>هل الخدمة داخل مدينة الرياض؟ <span>+</span></summary><p>نستقبل طلبات داخل الرياض، وتأكيد التغطية يكون بعد إرسال الحي وموقع السيارة ونوع الخدمة.</p></details>
-  <details><summary>هل يمكن معرفة التكلفة قبل الزيارة؟ <span>+</span></summary><p>أرسل نوع السيارة والموديل ووصف المشكلة. نوضح لك ما يمكن تقديره مبدئياً، وقد يتطلب السعر النهائي فحص الحالة.</p></details>
-  <details><summary>هل تقدمون فحص كمبيوتر؟ <span>+</span></summary><p>نعم، يمكنك طلب فحص كمبيوتر وقراءة أكواد الأعطال، مع توضيح أن الكود وحده لا يغني دائماً عن الفحص الفني.</p></details>
-  <details><summary>كيف أحجز موعد صيانة؟ <span>+</span></summary><p>اتصل على الرقم 0546703066 أو أرسل رسالة واتساب مع موقعك وتفاصيل السيارة.</p></details>
-</div></div></section>
 
-<section class="final-cta"><div class="container cta-inner"><div><span class="eyebrow light">لا تأجل صيانة سيارتك</span><h2>خلّنا نساعدك<br>ترجع للطريق <em>بثقة.</em></h2><p>أرسل لنا تفاصيل سيارتك وموقعك، ونبدأ معك خطوة بخطوة.</p></div><div class="cta-actions"><a class="btn btn-white" href="https://wa.me/966546703066?text=مرحباً، أريد طلب صيانة متنقلة لسيارتي" target="_blank">احجز عبر واتساب </a><a class="phone-link" href="tel:0546703066">0546703066 <span>اتصل الآن</span></a></div></div></section>
+<!-- ============ Brands ============ -->
+<section class="section section--tight brands" id="brands" aria-labelledby="brandsTitle">
+  <div class="container">
+    <div class="brands__head" data-reveal>
+      <span class="eyebrow" data-i18n="brands.eyebrow">السيارات اللي بنشتغل عليها</span>
+      <h2 id="brandsTitle" data-i18n="brands.title">فخمة وإنجليزية وصينية، بنشتغل على كلها</h2>
+      <p data-i18n="brands.sub">من BMW ومرسيدس ورينج روفر وجاكوار ومازيراتي، للسيارات الصينية والإنجليزية. نفس الخدمة المتنقلة أمام بابك: توضيب ماكينة، عفشة، فحص وبرمجة كمبيوتر، وميكانيكا عامة.</p>
+    </div>
+    <ul class="brands__list" data-reveal>
+      <li dir="ltr">BMW</li>
+      <li dir="ltr">Mercedes-Benz</li>
+      <li dir="ltr">Range Rover</li>
+      <li dir="ltr">Jaguar</li>
+      <li dir="ltr">Maserati</li>
+      <li class="is-cat" data-i18n="brands.cn">سيارات صينية</li>
+      <li class="is-cat" data-i18n="brands.en">سيارات إنجليزية</li>
+    </ul>
+    <p class="brands__note" data-reveal>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+      <span data-i18n="brands.note">عربيتك مش في القايمة؟ كلّمنا وقول لنا النوع، وهنقولك لو نقدر نخدمها.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ============ 3D showcase ============ -->
+<section class="section section--dark" aria-labelledby="showcaseTitle">
+  <div class="container">
+    <div class="showcase">
+      <div data-reveal>
+        <span class="eyebrow" data-i18n="show.eyebrow">ورشة كاملة في الشارع</span>
+        <h2 id="showcaseTitle" data-i18n="show.title">شوف خدماتنا من كل زاوية</h2>
+        <p data-i18n="show.text">مش لازم تودّي العربية ورشة وتستنى. الفني بيجي بأدواته وأجهزة الفحص، ويشتغل على سيارتك في مكانها. كل خدمة من الخمس بتتنفذ عندك، وبتشوف كل خطوة بعينك.</p>
+        <ul class="showcase__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="show.l1">بدون سحب سيارة وبدون انتظار في ورشة.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="show.l2">تشخيص بالكمبيوتر قبل تغيير أي قطعة.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="show.l3">تشوف الشغل قدامك خطوة بخطوة.</span></li>
+        </ul>
+        <div class="btn-row" style="margin-top:28px">
+          <a class="btn" href="tel:0546703066" data-i18n="show.cta">احجز موعدك الآن</a>
+        </div>
+      </div>
+      <div class="scene" aria-hidden="true">
+        <div class="scene__glow"></div>
+        <div class="cube">
+          <div class="cube__face cube__face--1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4l2-3h4l2 3h4"/><path d="M4 12v5h16v-5"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/></svg><span>ماكينة</span></div>
+          <div class="cube__face cube__face--2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c0-3 2-5 5-5s5 2 5 5-2 5-5 5-5-2-5-5z"/><path d="M13 12c0-3 2-5 5-5s3 2 3 5-1 5-3 5"/></svg><span>عفشة</span></div>
+          <div class="cube__face cube__face--3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 9h6v6H9z"/></svg><span>كمبيوتر</span></div>
+          <div class="cube__face cube__face--4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L21 21H3l9.7-9.7a4 4 0 0 1 2-5z"/></svg><span>ميكانيكا</span></div>
+          <div class="cube__face cube__face--5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17V7a1 1 0 0 1 1-1h9v11"/><path d="M13 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><span>عند بابك</span></div>
+          <div class="cube__face cube__face--6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span>الرياض</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ How it works ============ -->
+<section class="section" id="how" aria-labelledby="howTitle">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow" data-i18n="how.eyebrow">كيف نعمل</span>
+      <h2 id="howTitle" data-i18n="how.title">من الاتصال إلى التسليم… خمس خطوات</h2>
+      <p data-i18n="how.sub">خطوات واضحة، بدون مفاجآت. تعرف إيه اللي بيحصل في كل مرحلة قبل ما تبدأ.</p>
+    </div>
+    <div class="steps">
+      <article class="step" data-reveal><div class="step__num"></div><h3 data-i18n="how.s1t">كلّمنا</h3><p data-i18n="how.s1p">اتصال أو واتساب على 0546703066، وقول لنا نوع السيارة والخدمة والحي.</p></article>
+      <article class="step" data-reveal><div class="step__num"></div><h3 data-i18n="how.s2t">نحدد المكان والوقت</h3><p data-i18n="how.s2p">نتفق معاك على العنوان والوقت اللي يناسبك، ونأكد لك الموعد.</p></article>
+      <article class="step" data-reveal><div class="step__num"></div><h3 data-i18n="how.s3t">نيجي لعندك</h3><p data-i18n="how.s3p">الفني يوصل بالمكان المتفق عليه بأدواته وأجهزة الفحص.</p></article>
+      <article class="step" data-reveal><div class="step__num"></div><h3 data-i18n="how.s4t">فحص وتشخيص</h3><p data-i18n="how.s4p">نفحص السيارة، بالكمبيوتر لما تحتاج، ونوضح لك المطلوب قبل الشغل.</p></article>
+      <article class="step" data-reveal><div class="step__num"></div><h3 data-i18n="how.s5t">الشغل والتسليم</h3><p data-i18n="how.s5p">تنفيذ الخدمة وتجربة السيارة قبل ما نسلمك، مع توضيح اللي اتعمل.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Why us ============ -->
+<section class="section section--alt" aria-labelledby="whyTitle">
+  <div class="container">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow" data-i18n="why.eyebrow">ليه على بابك أوتو</span>
+      <h2 id="whyTitle" data-i18n="why.title">لأن وقتك أغلى من مشوار للورشة</h2>
+      <p data-i18n="why.sub">خدمة صيانة متنقلة يعني العربية تتصان في مكانها، وأنت تشوف اللي بيحصل. دي الفكرة كلها.</p>
+    </div>
+    <div class="grid grid--3">
+      <article class="feature" data-reveal>
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17V7a1 1 0 0 1 1-1h9v11"/><path d="M13 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+        <div><h3 data-i18n="why.f1t">نيجي لعندك</h3><p data-i18n="why.f1p">مفيش سحب سيارة ولا انتظار في ورشة. تحدد المكان، ونوصل له.</p></div>
+      </article>
+      <article class="feature" data-reveal>
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <div><h3 data-i18n="why.f2t">تشوف الشغل بعينك</h3><p data-i18n="why.f2p">العربية قدامك، وتقدر تتابع كل خطوة وتاخد تفاصيلها من الفني.</p></div>
+      </article>
+      <article class="feature" data-reveal>
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M9 9h6v6H9z"/></svg></div>
+        <div><h3 data-i18n="why.f3t">تشخيص قبل التغيير</h3><p data-i18n="why.f3p">نقرأ أعطال الكمبيوتر ونحدد المشكلة، وبنقولك إيه اللي محتاج تغيير.</p></div>
+      </article>
+      <article class="feature" data-reveal>
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <div><h3 data-i18n="why.f4t">فني متخصص</h3><p data-i18n="why.f4p">كل خدمة يتولاها فني شغله فيها، مش أي حد بيشتغل في أي حاجة.</p></div>
+      </article>
+      <article class="feature" data-reveal>
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><h3 data-i18n="why.f5t">تغطية واسعة</h3><p data-i18n="why.f5p">شمال وشرق ووسط الرياض. ولو حيّك بره القايمة، كلّمنا وهنقولك.</p></div>
+      </article>
+      <article class="feature" data-reveal>
+        <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div>
+        <div><h3 data-i18n="why.f6t">رقم واحد للتواصل</h3><p data-i18n="why.f6p">اتصال أو واتساب على 0546703066، بدون وسيط وبدون لف ودوران.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Van / equipment split ============ -->
+<section class="section" aria-labelledby="vanTitle">
+  <div class="container">
+    <div class="split">
+      <div class="split__media" data-reveal="zoom">
+        <img src="assets/img/scene.jpg" alt="سيارة على بابك أوتو المجهزة أثناء صيانة سيارة أمام منزل" data-i18n-attr="alt:van.alt" width="990" height="439" loading="lazy">
+        <span class="split__badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="van.badge">ورشة متنقلة مجهزة</span></span>
+      </div>
+      <div data-reveal>
+        <span class="eyebrow" data-i18n="van.eyebrow">الورشة بتتحرك</span>
+        <h2 id="vanTitle" data-i18n="van.title">عربيتنا مجهزة… والعربية بتتصان في مكانها</h2>
+        <p data-i18n="van.text">معانا الأدوات وأجهزة فحص الكمبيوتر اللي نحتاجها في الشغل المتنقل، فمش بنضطر ننقل سيارتك. بنشتغل عندك، ونسيب المكان أنضف مما كان.</p>
+        <ul class="checklist">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="van.c1">أدوات ميكانيكا كاملة داخل السيارة.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="van.c2">جهاز فحص وبرمجة كمبيوتر السيارة.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="van.c3">بنقولك إيه اللي محتاج تغيير قبل ما نغيّر.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span data-i18n="van.c4">تجربة السيارة قبل التسليم.</span></li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn--navy" href="https://wa.me/966546703066" target="_blank" rel="noopener" data-i18n="van.cta1">كلّمنا واتساب</a>
+          <a class="btn btn--ghost" href="about.html" data-i18n="van.cta2">اعرف أكثر عننا</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Coverage ============ -->
+<section class="section section--alt" id="areas" aria-labelledby="areasTitle">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow" data-i18n="areas.eyebrow">مناطق التغطية</span>
+      <h2 id="areasTitle" data-i18n="areas.title">نغطي شمال وشرق ووسط الرياض</h2>
+      <p data-i18n="areas.sub">خدمة الصيانة المتنقلة بتوصل لك في مكانك داخل نطاق التغطية. حدد منطقتك وكلّمنا.</p>
+    </div>
+    <div class="grid grid--3">
+      <article class="area" data-reveal>
+        <div class="area__head">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 7v10l8 5 8-5V7l-8-5z"/><path d="M12 22V12"/></svg>
+          <h3 data-i18n="areas.a1t">شمال الرياض</h3>
+        </div>
+        <ul>
+          <li data-i18n="areas.a1n1">العليا</li><li data-i18n="areas.a1n2">الملقا</li><li data-i18n="areas.a1n3">حطين</li><li data-i18n="areas.a1n4">النرجس</li><li data-i18n="areas.a1n5">الياسمين</li><li data-i18n="areas.a1n6">القيروان</li>
+        </ul>
+      </article>
+      <article class="area" data-reveal>
+        <div class="area__head">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 4 5.6 4 9s-1.5 6.4-4 9c-2.5-2.6-4-5.6-4-9s1.5-6.4 4-9z"/></svg>
+          <h3 data-i18n="areas.a2t">شرق الرياض</h3>
+        </div>
+        <ul>
+          <li data-i18n="areas.a2n1">الروضة</li><li data-i18n="areas.a2n2">الحمراء</li><li data-i18n="areas.a2n3">قرطبة</li><li data-i18n="areas.a2n4">النسيم</li><li data-i18n="areas.a2n5">الخليج</li><li data-i18n="areas.a2n6">الريان</li>
+        </ul>
+      </article>
+      <article class="area" data-reveal>
+        <div class="area__head">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg>
+          <h3 data-i18n="areas.a3t">وسط الرياض</h3>
+        </div>
+        <ul>
+          <li data-i18n="areas.a3n1">الملز</li><li data-i18n="areas.a3n2">الفيصلية</li><li data-i18n="areas.a3n3">المربع</li><li data-i18n="areas.a3n4">العود</li><li data-i18n="areas.a3n5">الديرة</li><li data-i18n="areas.a3n6">الوشم</li>
+        </ul>
+      </article>
+    </div>
+    <div class="area__note" data-reveal>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+      <span data-i18n="areas.note">حيّك مش في القايمة؟ كلّمنا على 0546703066 وهنقولك لو نوصلك.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="section-head center" data-reveal>
+      <span class="eyebrow" data-i18n="faq.eyebrow">أسئلة شائعة</span>
+      <h2 id="faqTitle" data-i18n="faq.title">أسئلة بتيجي قبل أول اتصال</h2>
+    </div>
+    <div class="faq">
+      <details class="faq__item" data-reveal open>
+        <summary data-i18n="faq.q1">إزاي أحجز موعد؟</summary>
+        <div class="faq__body"><p data-i18n="faq.a1">اتصل أو ابعت واتساب على 0546703066، وقول لنا نوع السيارة والخدمة والحي. نحدد معاك المكان والوقت المناسب.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary data-i18n="faq.q2">بتخدموا إيه المناطق؟</summary>
+        <div class="faq__body"><p data-i18n="faq.a2">شمال وشرق ووسط الرياض. لو حيّك بره النطاق ده، كلّمنا وهنقولك لو نقدر نوصل لك.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary data-i18n="faq.q3">بتفحصوا بالكمبيوتر؟</summary>
+        <div class="faq__body"><p data-i18n="faq.a3">نعم. فحص أعطال الكمبيوتر جزء من الخدمة، وبنستخدمه قبل ما نحدد القطع اللي محتاجة تغيير.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary data-i18n="faq.q4">لازم أكون موجود وقت الصيانة؟</summary>
+        <div class="faq__body"><p data-i18n="faq.a4">الأفضل إنك تكون موجود عشان تشوف الشغل وتاخد تفاصيل اللي اتعمل، لكن لو مش ممكن، نتفق معاك قبل البدء.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary data-i18n="faq.q5">بتشتغلوا على إيه بالظبط؟</summary>
+        <div class="faq__body"><p data-i18n="faq.a5">توضيب ماكينة، عفشة، فحص وبرمجة كمبيوتر السيارة، وميكانيكا عامة تشمل الصيانة الدورية وتغيير الزيت والفلاتر والسيور. كل ده متنقل أمام بيتك.</p></div>
+      </details>
+      <details class="faq__item" data-reveal>
+        <summary data-i18n="faq.q6">إزاي أعرف تكلفة الخدمة؟</summary>
+        <div class="faq__body"><p data-i18n="faq.a6">التكلفة تختلف حسب نوع الخدمة والسيارة والقطع المطلوبة. بنفحص الأول ونقولك المطلوب، وتقرر قبل ما نبدأ الشغل.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA band ============ -->
+<section class="section section--tight">
+  <div class="container">
+    <div class="cta-band" data-reveal="zoom">
+      <div class="cta-band__inner">
+        <div>
+          <h2 data-i18n="cta.title">عربيتك محتاجة صيانة؟ ورشتنا بتيجي لك.</h2>
+          <p data-i18n="cta.text">اتصل الآن أو ابعت رسالة واتساب، وقول لنا نوع السيارة والحي، ونحدد معاك الموعد.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn--lg" href="tel:0546703066">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+            <span data-i18n="cta.call">0546703066</span>
+          </a>
+          <a class="btn btn--lg btn--ghost" href="contact.html" data-i18n="cta.form">اطلب عبر الفورم</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
-<footer class="site-footer"><div class="container footer-main"><div class="brand footer-brand"><img src="logo.jpeg" alt="شعار ورشة على بابك" onerror="this.style.display='none'"><span>ورشة <b>على بابك</b><small>صيانة متنقلة بالرياض</small></span></div><p>صيانة سيارتك تبدأ برسالة. تواصل معنا وحدد موقعك داخل الرياض.</p><div class="footer-links"><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="contact.html">اتصل بنا</a><a href="tel:0546703066">0546703066</a></div></div><div class="container copyright">© <span id="year"></span> ورشة على بابك. جميع الحقوق محفوظة.</div></footer>
-<div class="floating-actions">
-<a class="float-call" href="tel:0546703066" aria-label="اتصال هاتفي" title="اتصال">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 2.8 9.2 2a1.7 1.7 0 0 1 2 1l1.1 3a1.7 1.7 0 0 1-.4 1.8L10.4 9.3a14 14 0 0 0 4.3 4.3l1.5-1.5a1.7 1.7 0 0 1 1.8-.4l3 1.1a1.7 1.7 0 0 1 1 2l-.8 2.6a2.3 2.3 0 0 1-2.3 1.7C10.5 19.1 4.9 13.5 4.9 5.1a2.3 2.3 0 0 1 1.7-2.3Z"/></svg><b>اتصال</b></a>
-<a class="float-wa" href="https://wa.me/966546703066" target="_blank" rel="noopener" aria-label="واتساب" title="واتساب">
-<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.2A12.6 12.6 0 0 0 5.2 22.3L3.5 28.5l6.4-1.7A12.7 12.7 0 1 0 16 3.2Zm0 22.9a10.2 10.2 0 0 1-5.2-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A10.2 10.2 0 1 1 16 26.1Zm5.6-7.6c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.3 8.3 0 0 1-2.5-1.5 9.3 9.3 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4a11.6 11.6 0 0 0 4.5 4c.6.3 1.1.5 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.8-.7 2.1-1.4s.3-1.3.2-1.4-.2-.2-.5-.4Z"/></svg><b>واتساب</b></a></div>
-<script src="script.js"></script>
-</body></html>
+
+<!-- ============ Footer ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand-col">
+        <div class="footer__brand">
+          <img src="assets/img/logo.jpg" alt="شعار على بابك أوتو" data-i18n-attr="alt:brand.alt" width="46" height="46" loading="lazy">
+          <div>
+            <strong data-i18n="brand.name">على بابك أوتو</strong>
+            <span data-i18n="brand.tag">صيانة متنقلة بالرياض</span>
+          </div>
+        </div>
+        <p data-i18n="footer.about">ورشة صيانة سيارات متنقلة في الرياض: توضيب ماكينة، عفشة، فحص وبرمجة كمبيوتر، وميكانيكا عامة، أمام بيتك أو مكتبك.</p>
+      </div>
+      <div>
+        <h4 data-i18n="footer.links">روابط سريعة</h4>
+        <ul class="footer__links">
+          <li><a href="index.html" data-i18n="nav.home">الرئيسية</a></li>
+          <li><a href="index.html#services" data-i18n="nav.services">خدماتنا</a></li>
+          <li><a href="index.html#how" data-i18n="nav.how">كيف نعمل</a></li>
+          <li><a href="index.html#areas" data-i18n="nav.areas">مناطق التغطية</a></li>
+          <li><a href="about.html" data-i18n="nav.about">من نحن</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="footer.services">خدماتنا</h4>
+        <ul class="footer__links">
+          <li><a href="index.html#services" data-i18n="s1.title">توضيب ماكينة</a></li>
+          <li><a href="index.html#services" data-i18n="s2.title">عفشة</a></li>
+          <li><a href="index.html#services" data-i18n="s3.title">فحص وبرمجة كمبيوتر السيارة</a></li>
+          <li><a href="index.html#services" data-i18n="s4.title">ميكانيكا عامة</a></li>
+          <li><a href="index.html#services" data-i18n="s5.title">خدمة أمام البيت</a></li>
+        </ul>
+      </div>
+      <div class="footer__col--contact">
+        <h4 data-i18n="footer.contact">تواصل معنا</h4>
+        <ul class="footer__contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:0546703066" dir="ltr">0546703066</a></li>
+          <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><a href="https://wa.me/966546703066" target="_blank" rel="noopener" data-i18n="footer.wa">واتساب</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 4 5.6 4 9s-1.5 6.4-4 9c-2.5-2.6-4-5.6-4-9s1.5-6.4 4-9z"/></svg><a href="https://www.alibabakauto.com" target="_blank" rel="noopener" dir="ltr">www.alibabakauto.com</a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-i18n="footer.areas">شمال · شرق · وسط الرياض</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span data-i18n="footer.copy">© 2026 على بابك أوتو، جميع الحقوق محفوظة.</span>
+      <span data-i18n="footer.made">صيانة سيارات متنقلة في الرياض</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ Floating actions (bottom left) ============ -->
+<div class="float-actions">
+  <a class="float-btn float-btn--call" href="tel:0546703066" data-i18n-aria="float.call" aria-label="اتصل الآن 0546703066">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+    <span class="float-btn__tip" data-i18n="float.callTip">اتصل: 0546703066</span>
+  </a>
+  <a class="float-btn float-btn--wa" href="https://wa.me/966546703066" target="_blank" rel="noopener" data-i18n-aria="float.wa" aria-label="واتساب 0546703066">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.3-1.7c-.1-.3 0-.4.1-.5l.4-.5a2 2 0 0 0 .3-.5.6.6 0 0 0 0-.5c0-.1-.6-1.4-.8-1.9s-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-1 2.2 5.2 5.2 0 0 0 1.1 2.8 11.8 11.8 0 0 0 4.6 4 5.3 5.3 0 0 0 3.2.6 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.5-.3z"/></svg>
+    <span class="float-btn__tip" data-i18n="float.waTip">واتساب: 0546703066</span>
+  </a>
+</div>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
