@@ -38,8 +38,35 @@
   "priceRange": "حسب الخدمة",
   "areaServed": [
     {"@type":"City","name":"الرياض","address":{"@type":"PostalAddress","addressLocality":"الرياض","addressCountry":"SA"}},
-    {"@type":"Place","name":"شمال الرياض"},
-    {"@type":"Place","name":"وسط الرياض"}
+    {"@type":"Place","name":"النرجس","alternateName":"Al Narjis"},
+    {"@type":"Place","name":"الياسمين","alternateName":"Al Yasmin"},
+    {"@type":"Place","name":"القيروان","alternateName":"Al Qairawan"},
+    {"@type":"Place","name":"الورود","alternateName":"Al Wurud"},
+    {"@type":"Place","name":"حطين","alternateName":"Hittin"},
+    {"@type":"Place","name":"الغدير","alternateName":"Al Ghadir"},
+    {"@type":"Place","name":"الملقا","alternateName":"Al Malqa"},
+    {"@type":"Place","name":"المرسلات","alternateName":"Al Mursalat"},
+    {"@type":"Place","name":"السليمانية","alternateName":"Al Sulimaniyah"},
+    {"@type":"Place","name":"التعاون","alternateName":"Al Taawun"},
+    {"@type":"Place","name":"العليا","alternateName":"Olaya"},
+    {"@type":"Place","name":"التخصصي","alternateName":"Al Takhassusi"},
+    {"@type":"Place","name":"الدرعية","alternateName":"Diriyah"},
+    {"@type":"Place","name":"الروضة","alternateName":"Al Rawdah"},
+    {"@type":"Place","name":"النزهة","alternateName":"Al Nuzhah"},
+    {"@type":"Place","name":"الازدهار","alternateName":"Al Izdihar"},
+    {"@type":"Place","name":"المروج","alternateName":"Al Muruj"},
+    {"@type":"Place","name":"عرقة","alternateName":"Irqah"},
+    {"@type":"Place","name":"الصحافة","alternateName":"Al Sahafah"},
+    {"@type":"Place","name":"اليرموك","alternateName":"Al Yarmouk"},
+    {"@type":"Place","name":"البديعة","alternateName":"Al Badiah"},
+    {"@type":"Place","name":"لبن","alternateName":"Laban"},
+    {"@type":"Place","name":"الفلاح","alternateName":"Al Falah"},
+    {"@type":"Place","name":"الجزيرة","alternateName":"Al Jazirah"},
+    {"@type":"Place","name":"المربع","alternateName":"Al Murabba"},
+    {"@type":"Place","name":"الخليج","alternateName":"Al Khaleej"},
+    {"@type":"Place","name":"قرطبة","alternateName":"Qurtubah"},
+    {"@type":"Place","name":"العقيق","alternateName":"Al Aqiq"},
+    {"@type":"Place","name":"الملز","alternateName":"Al Malaz"}
   ],
   "knowsLanguage": ["ar","en"],
   "hasOfferCatalog": {
@@ -63,7 +90,7 @@
 <div class="topbar">
   <div class="container">
     <ul class="topbar__list">
-      <li><span class="topbar__dot" aria-hidden="true"></span><span data-i18n="topbar.status">نستقبل الطلبات، شمال ووسط الرياض</span></li>
+      <li><span class="topbar__dot" aria-hidden="true"></span><span data-i18n="topbar.status">نستقبل الطلبات، أغلب أحياء الرياض</span></li>
       <li>
         <a href="tel:0546703066" dir="ltr">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
@@ -159,7 +186,7 @@
           </a>
           <div class="contact-card">
             <span class="contact-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-            <span><small data-i18n="contact.areasLabel">مناطق التغطية</small><strong data-i18n="contact.areasValue">شمال ووسط الرياض</strong></span>
+            <span><small data-i18n="contact.areasLabel">مناطق التغطية</small><strong data-i18n="contact.areasValue">أغلب أحياء الرياض</strong></span>
           </div>
           <div class="contact-card">
             <span class="contact-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 4 5.6 4 9s-1.5 6.4-4 9c-2.5-2.6-4-5.6-4-9s1.5-6.4 4-9z"/></svg></span>
@@ -212,8 +239,35 @@
               <label for="f-area" data-i18n="form.area">المنطقة <span class="req">*</span></label>
               <select id="f-area" name="area" data-required>
                 <option value="" data-i18n="form.areaPh">اختر منطقتك</option>
-                <option value="north" data-i18n="form.areaN">شمال الرياض</option>
-                <option value="central" data-i18n="form.areaC">وسط الرياض</option>
+                <option value="al-narjis" data-i18n="areas.d1">النرجس</option>
+                <option value="al-yasmin" data-i18n="areas.d2">الياسمين</option>
+                <option value="al-qairawan" data-i18n="areas.d3">القيروان</option>
+                <option value="al-wurud" data-i18n="areas.d4">الورود</option>
+                <option value="hittin" data-i18n="areas.d5">حطين</option>
+                <option value="al-ghadir" data-i18n="areas.d6">الغدير</option>
+                <option value="al-malqa" data-i18n="areas.d7">الملقا</option>
+                <option value="al-mursalat" data-i18n="areas.d8">المرسلات</option>
+                <option value="al-sulimaniyah" data-i18n="areas.d9">السليمانية</option>
+                <option value="al-taawun" data-i18n="areas.d10">التعاون</option>
+                <option value="olaya" data-i18n="areas.d11">العليا</option>
+                <option value="al-takhassusi" data-i18n="areas.d12">التخصصي</option>
+                <option value="diriyah" data-i18n="areas.d13">الدرعية</option>
+                <option value="al-rawdah" data-i18n="areas.d14">الروضة</option>
+                <option value="al-nuzhah" data-i18n="areas.d15">النزهة</option>
+                <option value="al-izdihar" data-i18n="areas.d16">الازدهار</option>
+                <option value="al-muruj" data-i18n="areas.d17">المروج</option>
+                <option value="irqah" data-i18n="areas.d18">عرقة</option>
+                <option value="al-sahafah" data-i18n="areas.d19">الصحافة</option>
+                <option value="al-yarmouk" data-i18n="areas.d20">اليرموك</option>
+                <option value="al-badiah" data-i18n="areas.d21">البديعة</option>
+                <option value="laban" data-i18n="areas.d22">لبن</option>
+                <option value="al-falah" data-i18n="areas.d23">الفلاح</option>
+                <option value="al-jazirah" data-i18n="areas.d24">الجزيرة</option>
+                <option value="al-murabba" data-i18n="areas.d25">المربع</option>
+                <option value="al-khaleej" data-i18n="areas.d26">الخليج</option>
+                <option value="qurtubah" data-i18n="areas.d27">قرطبة</option>
+                <option value="al-aqiq" data-i18n="areas.d28">العقيق</option>
+                <option value="al-malaz" data-i18n="areas.d29">الملز</option>
                 <option value="other" data-i18n="form.areaO">منطقة أخرى / خارج القائمة</option>
               </select>
               <span class="field__err" data-i18n="form.errRequired">مطلوب</span>
@@ -244,7 +298,7 @@
       <div>
         <span class="eyebrow" data-i18n="areas.eyebrow">مناطق التغطية</span>
         <h2 id="mapTitle" data-i18n="contact.mapTitle">الرياض، نطاق تغطيتنا</h2>
-        <p data-i18n="contact.mapSub">بنشتغل في شمال ووسط الرياض. افتح الخريطة للوصول لمنطقتك.</p>
+        <p data-i18n="contact.mapSub">بنشتغل في أغلب أحياء الرياض. افتح الخريطة للوصول لمنطقتك.</p>
       </div>
       <a class="btn btn--ghost" href="https://www.google.com/maps/search/?api=1&query=Riyadh%2C+Saudi+Arabia" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
@@ -327,7 +381,7 @@
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:0546703066" dir="ltr">0546703066</a></li>
           <li><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><a href="https://wa.me/966546703066" target="_blank" rel="noopener" data-i18n="footer.wa">واتساب</a></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 4 5.6 4 9s-1.5 6.4-4 9c-2.5-2.6-4-5.6-4-9s1.5-6.4 4-9z"/></svg><a href="https://www.alibabakauto.com" target="_blank" rel="noopener" dir="ltr">www.alibabakauto.com</a></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-i18n="footer.areas">شمال ووسط الرياض</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><span data-i18n="footer.areas">أغلب أحياء الرياض</span></li>
         </ul>
       </div>
     </div>
